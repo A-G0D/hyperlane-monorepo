@@ -1,5 +1,7 @@
 # @hyperlane-xyz/cosmos-types
 
+## 45.1.1
+
 ## 45.1.0
 
 ## 45.0.1

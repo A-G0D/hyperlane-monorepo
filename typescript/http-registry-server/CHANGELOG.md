@@ -1,5 +1,13 @@
 # @hyperlane-xyz/http-registry-server
 
+## 45.1.1
+
+### Patch Changes
+
+- Updated dependencies [f265d2f]
+  - @hyperlane-xyz/sdk@45.1.1
+  - @hyperlane-xyz/utils@45.1.1
+
 ## 45.1.0
 
 ### Patch Changes

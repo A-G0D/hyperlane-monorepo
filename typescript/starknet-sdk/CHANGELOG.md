@@ -1,5 +1,13 @@
 # @hyperlane-xyz/starknet-sdk
 
+## 30.0.6
+
+### Patch Changes
+
+- @hyperlane-xyz/starknet-core@45.1.1
+- @hyperlane-xyz/utils@45.1.1
+- @hyperlane-xyz/provider-sdk@11.0.3
+
 ## 30.0.5
 
 ### Patch Changes

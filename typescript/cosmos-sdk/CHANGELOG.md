@@ -1,5 +1,13 @@
 # @hyperlane-xyz/cosmos-sdk
 
+## 45.1.1
+
+### Patch Changes
+
+- @hyperlane-xyz/cosmos-types@45.1.1
+- @hyperlane-xyz/utils@45.1.1
+- @hyperlane-xyz/provider-sdk@11.0.3
+
 ## 45.1.0
 
 ### Patch Changes

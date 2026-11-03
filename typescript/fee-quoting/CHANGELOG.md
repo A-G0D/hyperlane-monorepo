@@ -1,5 +1,15 @@
 # @hyperlane-xyz/fee-quoting
 
+## 27.3.18
+
+### Patch Changes
+
+- Updated dependencies [f265d2f]
+  - @hyperlane-xyz/sdk@45.1.1
+  - @hyperlane-xyz/sealevel-sdk@45.1.1
+  - @hyperlane-xyz/utils@45.1.1
+  - @hyperlane-xyz/provider-sdk@11.0.3
+
 ## 27.3.17
 
 ### Patch Changes

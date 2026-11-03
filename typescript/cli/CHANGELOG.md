@@ -1,5 +1,7 @@
 # @hyperlane-xyz/cli
 
+## 45.1.1
+
 ## 45.1.0
 
 ### Minor Changes

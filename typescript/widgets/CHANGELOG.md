@@ -1,5 +1,18 @@
 # @hyperlane-xyz/widgets
 
+## 45.1.1
+
+### Patch Changes
+
+- Updated dependencies [f265d2f]
+  - @hyperlane-xyz/sdk@45.1.1
+  - @hyperlane-xyz/tron-sdk@26.0.3
+  - @hyperlane-xyz/aleo-sdk@45.1.1
+  - @hyperlane-xyz/cosmos-sdk@45.1.1
+  - @hyperlane-xyz/radix-sdk@45.1.1
+  - @hyperlane-xyz/utils@45.1.1
+  - @hyperlane-xyz/provider-sdk@11.0.3
+
 ## 45.1.0
 
 ### Patch Changes
